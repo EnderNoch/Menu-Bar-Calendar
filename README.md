@@ -79,7 +79,7 @@ link to this repository, modifying it and training AI models on it require the a
 written permission.
 
 Made by [EnderNoch](https://github.com/EnderNoch) (Atypical Maker) · part of
-[Atypical Maker Mac Apps](https://github.com/EnderNoch/Atypical-Maker-Mac-Apps).
+[Mac Apps](https://github.com/EnderNoch/Mac-Apps).
 
 ---
 
