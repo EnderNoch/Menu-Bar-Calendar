@@ -1,6 +1,6 @@
 # Menu Bar Calendar
 
-*[Po polsku niżej.](#po-polsku)*
+*[Po polsku niżej.](#user-content-po-polsku)*
 
 <img src="images/icon.png" width="128" alt="" align="right">
 
