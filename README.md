@@ -85,6 +85,8 @@ Made by [EnderNoch](https://github.com/EnderNoch) (Atypical Maker) · part of
 
 ## Po polsku
 
+*[In English above.](#user-content-menu-bar-calendar)*
+
 Kalendarz na pasku menu. Kliknij systemową ikonę kalendarza u góry ekranu, a otworzy się panel
 z tymi samymi czterema widokami co w Kalendarzu: **Dzień**, **Tydzień**, **Miesiąc** i
 **Rok**. Miesiąc pokazuje numery tygodni i kropkę pod każdym dniem z wydarzeniem, w kolorze
