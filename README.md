@@ -151,3 +151,13 @@ Wymaga macOS 26 lub nowszego i Maca z procesorem Apple.
 - **Otwiera się przy logowaniu.** Dodaje się sama przy pierwszym uruchomieniu. Wyłączysz to
   w Ustawieniach → Ogólne → Rzeczy otwierane podczas logowania i już tak zostanie.
 - **Ukrywanie ikony** to zadanie Ustawień → Pasek menu; ikona zachowuje swoje miejsce.
+
+### Licencja
+
+Wszelkie prawa zastrzeżone, zobacz [LICENSE](LICENSE). Możesz pobrać gotową aplikację i używać jej
+na własnym komputerze. To nie jest open source: kopiowanie kodu, rozpowszechnianie go inaczej niż
+linkiem do tego repozytorium, zmienianie go i trenowanie na nim modeli AI wymagają pisemnej zgody
+autora.
+
+Zrobił [EnderNoch](https://github.com/EnderNoch) (Atypical Maker) · część
+[Mac Apps](https://github.com/EnderNoch/Mac-Apps).
